@@ -284,7 +284,7 @@ struct LibraryView: View {
                             systemImage: book.isDownloadedLocal ? "checkmark.icloud" : "icloud.and.arrow.down"
                         )
                         .font(.caption2)
-                        .foregroundStyle(book.isDownloadedLocal ? .secondary : .blue)
+                        .foregroundStyle(book.isDownloadedLocal ? Color.secondary : Color.blue)
                     }
 
                     if book.fileSizeBytes > 0 {

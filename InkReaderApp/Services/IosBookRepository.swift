@@ -105,7 +105,7 @@ final class IosBookRepository: ObservableObject {
         defer { try? FileManager.default.removeItem(at: tempCopy) }
 
         let attrs = try FileManager.default.attributesOfItem(atPath: tempCopy.path)
-        let fileSize = (attrs?[.size] as? NSNumber)?.int64Value ?? 0
+        let fileSize = (attrs[.size] as? NSNumber)?.int64Value ?? 0
 
         let handle = try FileHandle(forReadingFrom: tempCopy)
         let head = (try? handle.read(upToCount: 128)) ?? Data()
@@ -332,9 +332,8 @@ final class IosBookRepository: ObservableObject {
             destURL: dest,
             config: driveConfig,
             onConfigUpdated: { [weak self] next in
-                await MainActor.run {
-                    self?.driveConfig = next
-                }
+                guard let repo = self else { return }
+                await MainActor.run { repo.driveConfig = next }
             },
             onProgress: onProgress
         )
@@ -374,7 +373,8 @@ final class IosBookRepository: ObservableObject {
             fileId: ref.id,
             config: driveConfig,
             onConfigUpdated: { [weak self] next in
-                await MainActor.run { self?.driveConfig = next }
+                guard let repo = self else { return }
+                await MainActor.run { repo.driveConfig = next }
             }
         )
         if meta.isFolder {
@@ -441,7 +441,8 @@ final class IosBookRepository: ObservableObject {
             jsonContent: json,
             config: driveConfig,
             onConfigUpdated: { [weak self] next in
-                await MainActor.run { self?.driveConfig = next }
+                guard let repo = self else { return }
+                await MainActor.run { repo.driveConfig = next }
             }
         )
         updateDriveConfig { cfg in
@@ -454,7 +455,8 @@ final class IosBookRepository: ObservableObject {
         let rawJson = try await driveService.downloadBackupJson(
             config: driveConfig,
             onConfigUpdated: { [weak self] next in
-                await MainActor.run { self?.driveConfig = next }
+                guard let repo = self else { return }
+                await MainActor.run { repo.driveConfig = next }
             }
         )
         return try applyImportedBackupJson(rawJson)
