@@ -1,0 +1,323 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000101 /* InkReaderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000201 /* InkReaderApp.swift */; };
+		A10000000000000000000102 /* GoogleDriveService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000202 /* GoogleDriveService.swift */; };
+		A10000000000000000000103 /* IosBookRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000203 /* IosBookRepository.swift */; };
+		A10000000000000000000104 /* LibraryPersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000204 /* LibraryPersistence.swift */; };
+		A10000000000000000000105 /* DriveBrowserView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000205 /* DriveBrowserView.swift */; };
+		A10000000000000000000106 /* LibraryDialogsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000206 /* LibraryDialogsView.swift */; };
+		A10000000000000000000107 /* LibraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000207 /* LibraryView.swift */; };
+		A10000000000000000000108 /* PdfReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000208 /* PdfReaderView.swift */; };
+		A10000000000000000000109 /* ReaderContainerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000209 /* ReaderContainerView.swift */; };
+		A10000000000000000000110 /* ReaderSettingsSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000210 /* ReaderSettingsSheet.swift */; };
+		A10000000000000000000111 /* ReflowableReaderView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000211 /* ReflowableReaderView.swift */; };
+		A10000000000000000000112 /* ThemeExtensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000212 /* ThemeExtensions.swift */; };
+		A10000000000000000000120 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000220 /* Assets.xcassets */; };
+		A10000000000000000000092 /* InkReaderCore in Frameworks */ = {isa = PBXBuildFile; productRef = A10000000000000000000091 /* InkReaderCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A10000000000000000000010 /* InkReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = InkReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A10000000000000000000201 /* InkReaderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkReaderApp.swift; sourceTree = "<group>"; };
+		A10000000000000000000202 /* GoogleDriveService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoogleDriveService.swift; sourceTree = "<group>"; };
+		A10000000000000000000203 /* IosBookRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IosBookRepository.swift; sourceTree = "<group>"; };
+		A10000000000000000000204 /* LibraryPersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryPersistence.swift; sourceTree = "<group>"; };
+		A10000000000000000000205 /* DriveBrowserView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DriveBrowserView.swift; sourceTree = "<group>"; };
+		A10000000000000000000206 /* LibraryDialogsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryDialogsView.swift; sourceTree = "<group>"; };
+		A10000000000000000000207 /* LibraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryView.swift; sourceTree = "<group>"; };
+		A10000000000000000000208 /* PdfReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PdfReaderView.swift; sourceTree = "<group>"; };
+		A10000000000000000000209 /* ReaderContainerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderContainerView.swift; sourceTree = "<group>"; };
+		A10000000000000000000210 /* ReaderSettingsSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReaderSettingsSheet.swift; sourceTree = "<group>"; };
+		A10000000000000000000211 /* ReflowableReaderView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReflowableReaderView.swift; sourceTree = "<group>"; };
+		A10000000000000000000212 /* ThemeExtensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeExtensions.swift; sourceTree = "<group>"; };
+		A10000000000000000000220 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A10000000000000000000221 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A10000000000000000000030 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000092 /* InkReaderCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A10000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000301 /* InkReaderApp */,
+				A10000000000000000000011 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A10000000000000000000011 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000010 /* InkReader.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000301 /* InkReaderApp */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000201 /* InkReaderApp.swift */,
+				A10000000000000000000302 /* Services */,
+				A10000000000000000000303 /* Views */,
+				A10000000000000000000220 /* Assets.xcassets */,
+				A10000000000000000000221 /* Info.plist */,
+			);
+			path = InkReaderApp;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000302 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000202 /* GoogleDriveService.swift */,
+				A10000000000000000000203 /* IosBookRepository.swift */,
+				A10000000000000000000204 /* LibraryPersistence.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A10000000000000000000303 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A10000000000000000000205 /* DriveBrowserView.swift */,
+				A10000000000000000000206 /* LibraryDialogsView.swift */,
+				A10000000000000000000207 /* LibraryView.swift */,
+				A10000000000000000000208 /* PdfReaderView.swift */,
+				A10000000000000000000209 /* ReaderContainerView.swift */,
+				A10000000000000000000210 /* ReaderSettingsSheet.swift */,
+				A10000000000000000000211 /* ReflowableReaderView.swift */,
+				A10000000000000000000212 /* ThemeExtensions.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A10000000000000000000020 /* InkReader */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A10000000000000000000060 /* Build configuration list for PBXNativeTarget "InkReader" */;
+			buildPhases = (
+				A10000000000000000000031 /* Sources */,
+				A10000000000000000000030 /* Frameworks */,
+				A10000000000000000000032 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InkReader;
+			packageProductDependencies = (
+				A10000000000000000000091 /* InkReaderCore */,
+			);
+			productName = InkReader;
+			productReference = A10000000000000000000010 /* InkReader.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A10000000000000000000002 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					A10000000000000000000020 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = A10000000000000000000050 /* Build configuration list for PBXProject "InkReader" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = vi;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				vi,
+				Base,
+			);
+			mainGroup = A10000000000000000000001;
+			packageReferences = (
+				A10000000000000000000090 /* XCLocalSwiftPackageReference "Packages/InkReaderCore" */,
+			);
+			productRefGroup = A10000000000000000000011 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A10000000000000000000020 /* InkReader */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A10000000000000000000032 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000120 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A10000000000000000000031 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000101 /* InkReaderApp.swift in Sources */,
+				A10000000000000000000102 /* GoogleDriveService.swift in Sources */,
+				A10000000000000000000103 /* IosBookRepository.swift in Sources */,
+				A10000000000000000000104 /* LibraryPersistence.swift in Sources */,
+				A10000000000000000000105 /* DriveBrowserView.swift in Sources */,
+				A10000000000000000000106 /* LibraryDialogsView.swift in Sources */,
+				A10000000000000000000107 /* LibraryView.swift in Sources */,
+				A10000000000000000000108 /* PdfReaderView.swift in Sources */,
+				A10000000000000000000109 /* ReaderContainerView.swift in Sources */,
+				A10000000000000000000110 /* ReaderSettingsSheet.swift in Sources */,
+				A10000000000000000000111 /* ReflowableReaderView.swift in Sources */,
+				A10000000000000000000112 /* ThemeExtensions.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A10000000000000000000051 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A10000000000000000000052 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A10000000000000000000061 /* Debug */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = InkReaderApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inkreader.ios;
+				PRODUCT_NAME = InkReader;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A10000000000000000000062 /* Release */ = {
+			isa = PBXBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = InkReaderApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.inkreader.ios;
+				PRODUCT_NAME = InkReader;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A10000000000000000000050 /* Build configuration list for PBXProject "InkReader" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000051 /* Debug */,
+				A10000000000000000000052 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A10000000000000000000060 /* Build configuration list for PBXNativeTarget "InkReader" */ = {
+			isa = PBXConfigurationList;
+			buildConfigurations = (
+				A10000000000000000000061 /* Debug */,
+				A10000000000000000000062 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		A10000000000000000000090 /* XCLocalSwiftPackageReference "Packages/InkReaderCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Packages/InkReaderCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A10000000000000000000091 /* InkReaderCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A10000000000000000000090 /* XCLocalSwiftPackageReference "Packages/InkReaderCore" */;
+			productName = InkReaderCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+
+	};
+	rootObject = A10000000000000000000002 /* Project object */;
+}

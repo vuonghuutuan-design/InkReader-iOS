@@ -1,0 +1,11 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+.build/
+.swiftpm/
+Packages/InkReaderCore/.build/
+Packages/InkReaderCore/.swiftpm/
+*.ipa
+Payload/
